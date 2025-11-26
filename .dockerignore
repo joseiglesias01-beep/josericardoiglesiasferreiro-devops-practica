@@ -1,0 +1,9 @@
+pycache/
+*.pyc
+.git
+.gitignore
+.venv
+venv/
+.pytest_cache/
+.DS_store
+tests/
